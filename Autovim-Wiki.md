@@ -19,3 +19,7 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 ** Get typical values (alphabet, integers list, etc.)
 ** Get length of line (copy to a register)
 * Look at some puzzles and other languages to see how we could take advantage of VIM even more
+* Say that this was developed on an Android phone with VIM and Termux
+* Better introduction for people who would like to "try"
+* Tutorial
+* Better separation of the "Vimscript command line runner" v.s. the "golfing language" :)
