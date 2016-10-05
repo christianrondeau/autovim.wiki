@@ -25,3 +25,4 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 * Better separation of the "Vimscript command line runner" v.s. the "golfing language" :)
 * Code page (including basic ASCII)
 * Examples from PPCG
+* Edit util vimrc with digraph and bufenter vim filetype
