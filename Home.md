@@ -23,3 +23,5 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 * Better introduction for people who would like to "try"
 * Tutorial
 * Better separation of the "Vimscript command line runner" v.s. the "golfing language" :)
+* Code page (including basic ASCII)
+* Examples from PPCG
