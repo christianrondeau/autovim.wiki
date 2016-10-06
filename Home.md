@@ -9,7 +9,8 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 * <s>Handle command line parameters</s>
 * <s>Handle read/write from file</s>
 * Handle read from stdin and <s>write from stdout</s>
-* <s>Built-in mappings</s>
+* <s>Built-in mappings</s> (more? gg, f_d,  etc.
+* @x++, --, +=, -=
 * Windows (batch) support
 * Built-in functions
 ** Get a random number
