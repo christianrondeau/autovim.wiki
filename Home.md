@@ -8,7 +8,7 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 * <s>Handle recursive macros</s>
 * <s>Handle command line parameters</s>
 * <s>Handle read/write from file</s>
-* Handle read from stdin and <s>write from stdout</s>
+* <s>Handle read from stdin and write from stdout</s>
 * <s>Built-in mappings</s> (more? gg, f_d,  etc.
 * @x++, --, +=, -=
 * Windows (batch) support
@@ -20,10 +20,10 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 ** Get typical values (alphabet, integers list, etc.)
 ** Get length of line (copy to a register)
 * Look at some puzzles and other languages to see how we could take advantage of VIM even more
-* Say that this was developed on an Android phone with VIM and Termux
+* <s>Say that this was developed on an Android phone with VIM and Termux</s>
 * Better introduction for people who would like to "try"
 * Tutorial
 * Better separation of the "Vimscript command line runner" v.s. the "golfing language" :)
 * Code page (including basic ASCII)
 * Examples from PPCG
-* Edit util vimrc with digraph and bufenter vim filetype
+* <s>Edit util vimrc with digraph and bufenter vim filetype</s>
