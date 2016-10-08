@@ -10,10 +10,11 @@ For documentation, go to [doc/index.md](https://github.com/christianrondeau/auto
 * <s>Handle read/write from file</s>
 * <s>Handle read from stdin and write from stdout</s>
 * <s>Built-in mappings</s> (more? gg, f_d,  etc.
-* @x++, --, +=, -=
+* <s>@x++, --, +=, -=</s>
+* Short for execute ë
 * Windows (batch) support
 * Built-in functions
-** Get a random number
+** <s>Get a random number</s>
 ** Draw an ASCII grid (e.g. 4x5 filled with #)
 ** Get the middle position of a line
 ** ascii code to char and vice-versa (on a visual selection)
